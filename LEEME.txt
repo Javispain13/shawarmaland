@@ -1,0 +1,11 @@
+SHAWARMAND - PORTAL WEB
+
+Sube TODOS los archivos de esta carpeta a la raíz de tu repositorio de GitHub Pages.
+Abre index.html como página principal.
+
+Páginas: index, economia, ciudad, gobierno, ayuntamiento, noticias, comunidad y jugar.
+
+La calculadora funciona en el navegador. No hay backend ni conexión con el servidor de Minecraft.
+Las imágenes de ciudad son fondos provisionales; se sustituirán por las fotografías reales.
+
+La IP y el enlace de mods se han conservado del portal anterior.
